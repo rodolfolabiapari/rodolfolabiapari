@@ -29,7 +29,7 @@
 | Project | What it is |
 |---|---|
 | [homelab](https://github.com/rodolfolabiapari/homelab) | Ansible playbooks for my self-hosted services |
-| [dotfiles](https://github.com/rodolfolabiapari/dotfiles) | chezmoi-managed dotfiles for Linux and macOS |
+| [dotfiles](https://github.com/rodolfolabiapari/dotfiles) | Managed dotfiles for Linux and macOS |
 | [rage-against-the-ponto](https://github.com/rodolfolabiapari/rage-against-the-ponto) | Telegram bot that clocks me in and out (Python + Playwright) |
 | [ansible-arch](https://github.com/rodolfolabiapari/ansible-arch) | Arch Linux provisioning playbook |
 | [terraform-aws-s3-static-website](https://github.com/rodolfolabiapari/terraform-aws-s3-static-website) | Terraform module for static sites on S3 + CloudFront |
